@@ -1,9 +1,20 @@
+/* ============================================================
+   RESET
+   Strips default browser margin, padding, and box model
+   so all elements start from a consistent baseline.
+   ============================================================ */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+
+/* ============================================================
+   BODY — Page Layout
+   Centers all content vertically and horizontally.
+   Background uses a warm off-white (#f7f7f4).
+   ============================================================ */
 body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     background-color: #f7f7f4;
@@ -14,6 +25,12 @@ body {
     padding: 20px;
 }
 
+
+/* ============================================================
+   CARDS CONTAINER
+   Horizontal flex row that holds all pricing cards.
+   Cards sit side-by-side with a 24px gap.
+   ============================================================ */
 .cards-container {
     display: flex;
     flex-direction: row;
@@ -23,22 +40,35 @@ body {
     align-items: flex-start;
 }
 
+
+/* ============================================================
+   CARD — Base
+   Fixed 320px wide panel. Column flex so the CTA button
+   always anchors to the bottom via margin-top: auto.
+   ============================================================ */
 .card {
     display: flex;
     flex-direction: column;
     min-height: 380px;
-    background-color: #f2f1ed;
+    background-color: #f2f1ed; /* warm light card surface */
     border-radius: 4px;
     padding: 16px;
     width: 320px;
     flex-shrink: 0;
 }
 
+/* Groups the plan name, price, and features — stacked vertically */
 .card-top {
     display: flex;
     flex-direction: column;
 }
 
+
+/* ============================================================
+   CARD — Typography
+   ============================================================ */
+
+/* Plan name (e.g. "Hobby", "Pro") */
 .card-title {
     font-size: 22px;
     line-height: 28px;
@@ -47,6 +77,7 @@ body {
     margin-bottom: 8px;
 }
 
+/* Price row wrapper — aligns amount and period on the same baseline */
 .card-price {
     font-size: 20px;
     color: rgba(38, 37, 30, 0.5);
@@ -54,32 +85,43 @@ body {
     align-items: baseline;
 }
 
+/* The main price value (e.g. "$20" or "Free") */
 .card-price-amount {
     font-size: 22px;
     font-weight: 400;
     color: rgba(38, 37, 30, 0.5);
 }
 
+/* Billing suffix (e.g. "/mo.") — smaller than the amount */
 .card-price-period {
     font-size: 14px;
     color: rgba(38, 37, 30, 0.5);
 }
 
+
+/* ============================================================
+   CARD — Features Block
+   ============================================================ */
+
+/* Wrapper for the "Includes:" label and the feature checklist */
 .card-content {
     margin-bottom: 32px;
 }
 
+/* Small muted label above the checklist (e.g. "Includes:") */
 .includes-text {
     font-size: 16px;
     color: rgba(38, 37, 30, 0.5);
     margin: 16px 0px;
 }
 
+/* Feature list — removes default list bullet styling */
 .features-list {
     list-style: none;
     padding: 0;
 }
 
+/* Individual feature row — icon + label side by side */
 .features-list li {
     display: flex;
     align-items: center;
@@ -88,6 +130,7 @@ body {
     color: #26251e;
 }
 
+/* Checkmark icon — sits to the left of each feature label */
 .checkmark {
     color: #26251e;
     font-size: 14px;
@@ -95,12 +138,18 @@ body {
     font-weight: 400;
 }
 
+
+/* ============================================================
+   BUTTON — Base (Secondary)
+   Pill-shaped, light surface. Pushes to the card bottom
+   via margin-top: auto on the parent flex column.
+   ============================================================ */
 .download-button {
     margin-top: auto;
     width: fit-content;
     background-color: #e6e5e0;
     border: none;
-    border-radius: 999px;
+    border-radius: 999px; /* pill shape */
     padding: 14px 24px;
     font-size: 16px;
     font-weight: 500;
@@ -117,6 +166,10 @@ body {
     background-color: #D8D6CE;
 }
 
+/* ── Button Variant: Primary ─────────────────────────────────
+   Dark background with white text — used for the main CTA.
+   Applied via the .primary modifier class on the button.
+   ─────────────────────────────────────────────────────────── */
 .download-button.primary {
     background-color: #111;
     color: #fff;
@@ -130,6 +183,12 @@ body {
     background-color: #333;
 }
 
+
+/* ============================================================
+   PAGE LABEL
+   Fixed badge centered at the top of the viewport.
+   Identifies the current version (HTML vs JSX) of the page.
+   ============================================================ */
 .page-label {
     position: fixed;
     top: 16px;
@@ -143,6 +202,7 @@ body {
     box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
+/* Bold text inside the label — slightly darker than the muted subtitle */
 .page-label strong {
     color: #333;
 }

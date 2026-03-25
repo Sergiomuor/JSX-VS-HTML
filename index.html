@@ -4,20 +4,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pricing Plans — HTML version</title>
+
+    <!-- Google Fonts: preconnect speeds up font loading -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Font: Inter — weights 400 (regular), 500 (medium), 600, 700 used across the UI -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main stylesheet — all layout and component styles live here -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+    <!-- Page label — fixed badge at the top center, identifies this as the HTML version -->
     <p class="page-label"><strong>HTML version</strong> — static markup</p>
+
+    <!-- Cards container — horizontally lays out all pricing cards side by side -->
     <div class="cards-container">
+
+        <!-- ── Hobby Card ─────────────────────────────── -->
         <div class="card">
+
+            <!-- Top section: plan name, price, and features list -->
             <div class="card-top">
                 <h3 class="card-title">Hobby</h3>
+
+                <!-- Price — shows "Free" with no period suffix -->
                 <p class="card-price">
                     <span class="card-price-amount">Free</span>
                 </p>
+
+                <!-- Features block — includes-text label + checklist -->
                 <div class="card-content">
                     <p class="includes-text">Includes:</p>
                     <ul class="features-list">
@@ -36,15 +54,26 @@
                     </ul>
                 </div>
             </div>
+
+            <!-- CTA button — secondary style (light background) -->
             <button class="download-button secondary">Download</button>
         </div>
+        <!-- ── End Hobby Card ─────────────────────────── -->
+
+        <!-- ── Pro Card ───────────────────────────────── -->
         <div class="card">
+
+            <!-- Top section: plan name, price with billing period, and features list -->
             <div class="card-top">
                 <h3 class="card-title">Pro</h3>
+
+                <!-- Price — amount + billing period displayed inline -->
                 <p class="card-price">
                     <span class="card-price-amount">$20</span>
                     <span class="card-price-period">/mo.</span>
                 </p>
+
+                <!-- Features block — builds on the Hobby plan -->
                 <div class="card-content">
                     <p class="includes-text">Everything in Hobby, plus:</p>
                     <ul class="features-list">
@@ -67,8 +96,14 @@
                     </ul>
                 </div>
             </div>
+
+            <!-- CTA button — primary style (dark background, white text) -->
             <button class="download-button primary">Get Pro</button>
         </div>
+        <!-- ── End Pro Card ───────────────────────────── -->
+
     </div>
+    <!-- End cards-container -->
+
 </body>
 </html>

@@ -19,6 +19,17 @@ body {
     padding: 20px;
 }
 
+#root {
+    width: 100%;
+}
+
+@media (max-width: 1024px) {
+    body {
+        padding: 0;
+        align-items: flex-start;
+    }
+}
+
 .page-label {
     position: fixed;
     top: 16px;
