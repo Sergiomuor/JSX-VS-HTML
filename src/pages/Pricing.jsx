@@ -33,6 +33,15 @@ function Pricing() {
         buttonText: 'Get Pro',
         buttonVariant: 'primary',
     };
+    const alexPlan = {
+        title: 'alexPlan',
+        priceAmount: '$100',
+        pricePeriod: '/mo.',
+        includesText: 'Includes:',
+        features: ['Makes you rich'],
+        buttonText: 'Get an Alex',
+        buttonVariant: 'primary',
+    };
 
     return (
         // <> is a React Fragment — groups elements without adding extra HTML divs
@@ -43,6 +52,8 @@ function Pricing() {
                 {/* This is the same as: title="Hobby" price="Free" includesText="Includes:" etc. */}
                 <PricingCard {...hobbyPlan} />
                 <PricingCard {...proPlan} />
+                <PricingCard {...alexPlan} />
+
             </div>
         </>
     );
