@@ -183,6 +183,24 @@ body {
     background-color: #333;
 }
 
+/* ── Button Variant: Tertiary ────────────────────────────────
+   No background — border only. Used for lower-emphasis CTAs.
+   Applied via the .tertiary modifier class on the button.
+   ─────────────────────────────────────────────────────────── */
+.download-button.tertiary {
+    background-color: transparent;
+    border: 1.5px solid #26251e;
+    color: #26251e;
+}
+
+.download-button.tertiary:hover {
+    background-color: rgba(38, 37, 30, 0.06);
+}
+
+.download-button.tertiary:active {
+    background-color: rgba(38, 37, 30, 0.12);
+}
+
 
 /* ============================================================
    PAGE LABEL
